@@ -1,4 +1,4 @@
-Welcome to the polynomial.js wiki!
+Welcome to the polynomial.js wiki (work in progress)!
 
 Guides
 * [[Usage]]
